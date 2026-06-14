@@ -1,0 +1,1065 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>For My Beautiful Princess 👑✨</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&family=Cinzel+Decorative:wght@700&family=Bangers&family=Pirata+One&family=Architects+Daughter&family=Uncial+Antiqua&family=MedievalSharp&family=Sacramento&family=Fredoka:wght@400;600&display=swap');
+        
+        body { 
+            font-family: 'Fredoka', sans-serif; 
+            background: #12011c;
+            color: #fff1f2;
+            overflow-x: hidden;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        /* --- HYPER-CUTE PRINCESS ENVIRONMENT --- */
+        .realm-container {
+            min-height: 100vh;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 6rem 1rem;
+            overflow: hidden;
+        }
+
+        /* Ambient Royal Frame Architecture */
+        .realm-frame {
+            width: 100%;
+            max-width: 620px;
+            border-radius: 4rem;
+            padding: 3rem;
+            position: relative;
+            z-index: 10;
+            backdrop-filter: blur(25px);
+            -webkit-backdrop-filter: blur(25px);
+            transition: all 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .realm-frame:hover {
+            transform: scale(1.03) translateY(-8px);
+        }
+
+        /* --- THEMED FAIRYTALE STORYBOOKS --- */
+        
+        /* 1. Tangled: Sunburst Lavender Cathedral */
+        #realm-tangled { background: radial-gradient(circle at center, #420b6e 0%, #1e1b4b 100%); }
+        .frame-tangled { 
+            background: rgba(109, 40, 217, 0.3);
+            border: 4px dashed #fde047; 
+            box-shadow: 0 0 50px rgba(251, 191, 36, 0.4), inset 0 0 30px rgba(251, 191, 36, 0.2);
+        }
+        .font-tangled { font-family: 'Cinzel Decorative', serif; }
+
+        /* 2. Stitch: Pastel Lilo & Angel Beach Sunset */
+        #realm-stitch { background: linear-gradient(135deg, #2e1065 0%, #f43f5e 50%, #4c0519 100%); }
+        .frame-stitch { 
+            background: rgba(159, 18, 57, 0.45);
+            border: 4px solid #f472b6;
+            box-shadow: 0 0 50px rgba(244, 114, 182, 0.5);
+            border-radius: 4rem 2rem 4rem 2rem;
+        }
+
+        /* 3. Nemo: Magical Coral Bioluminescence */
+        #realm-nemo { background: radial-gradient(circle at top, #0f172a 0%, #0284c7 100%); }
+        .frame-nemo { 
+            background: rgba(15, 23, 42, 0.65);
+            border: 4px double #38bdf8;
+            box-shadow: 0 0 60px rgba(56, 189, 248, 0.5);
+        }
+
+        /* 4. Kuzco: The Empress's Ultimate Pastel Palace Grid (HER FAVORITE!) */
+        #realm-groove { background: linear-gradient(180deg, #4c0519 0%, #581c87 50%, #be185d 100%); }
+        .frame-groove { 
+            background: rgba(88, 28, 135, 0.45);
+            border: 5px solid #fbcfe8;
+            box-shadow: 0 0 60px #f472b6, inset 0 0 20px rgba(244, 114, 182, 0.3);
+        }
+        .font-groove { font-family: 'Bangers', cursive; letter-spacing: 0.15rem; }
+
+        /* 5. Pirates: Mermaid Lagoon */
+        #realm-pirates { background: radial-gradient(circle at bottom, #4c1d95 0%, #030712 100%); }
+        .frame-pirates { 
+            background: rgba(67, 56, 202, 0.5);
+            border: 4px solid #fbbf24;
+            box-shadow: 0 0 50px rgba(251, 191, 36, 0.4);
+        }
+        .font-pirates { font-family: 'Pirata One', cursive; }
+
+        /* 6. Moana: Te Fiti Flower Blossom Reef */
+        #realm-moana { background: linear-gradient(180deg, #065f46 0%, #022c22 100%); }
+        .frame-moana { 
+            background: rgba(6, 78, 59, 0.6);
+            border: 4px solid #34d399;
+            box-shadow: 0 0 50px rgba(52, 211, 153, 0.5);
+        }
+
+        /* 7. Toy Story: Pizza Planet Alien Arcade */
+        #realm-toystory { background: radial-gradient(circle at center, #1e1b4b 0%, #020617 100%); }
+        .frame-toystory { 
+            background: rgba(30, 27, 75, 0.65);
+            border: 4px solid #38bdf8;
+            box-shadow: 0 0 50px rgba(56, 189, 248, 0.5);
+        }
+
+        /* 8. Monsters: Pastel Flower Door Vault */
+        #realm-monsters { background: linear-gradient(135deg, #630b59 0%, #1e0026 100%); }
+        .frame-monsters { 
+            background: rgba(99, 11, 89, 0.4);
+            border: 4px solid #f472b6;
+            box-shadow: 0 0 50px rgba(244, 114, 182, 0.55);
+        }
+
+        /* 9. Cinderella: Midnight Glass & Shimmering Stars */
+        #realm-cinderella { background: radial-gradient(circle at top right, #075985 0%, #030712 100%); }
+        .frame-cinderella { 
+            background: rgba(14, 116, 144, 0.4);
+            border: 4px solid #bae6fd;
+            box-shadow: 0 0 60px rgba(186, 230, 253, 0.5);
+        }
+        .font-royal { font-family: 'Uncial Antiqua', serif; }
+
+        /* 10. Beauty: Enchanted Rose Sanctuary */
+        #realm-beauty { background: linear-gradient(180deg, #9f1239 0%, #27000b 100%); }
+        .frame-beauty { 
+            background: rgba(159, 12, 57, 0.4);
+            border: 4px solid #fda4af;
+            box-shadow: 0 0 60px rgba(253, 164, 175, 0.55);
+        }
+        .font-gothic { font-family: 'MedievalSharp', cursive; }
+
+        /* 11. Aladdin: Jasmine's Starry Purple Night */
+        #realm-aladdin { background: radial-gradient(circle at center, #6b21a8 0%, #1e0038 100%); }
+        .frame-aladdin { 
+            background: rgba(107, 33, 168, 0.4);
+            border: 4px solid #f472b6;
+            box-shadow: 0 0 50px rgba(244, 114, 182, 0.45);
+        }
+
+        /* 12. Frozen: Glacial Diamond Sparkle Palace */
+        #realm-frozen { background: linear-gradient(180deg, #0284c7 0%, #021a2e 100%); }
+        .frame-frozen { 
+            background: rgba(2, 132, 199, 0.35);
+            border: 4px solid #e0f2fe;
+            box-shadow: 0 0 70px rgba(224, 242, 254, 0.6);
+        }
+
+        /* --- BACKGROUND PARTICLES SYSTEMS --- */
+        .ambient-particle {
+            position: absolute;
+            pointer-events: none;
+            user-select: none;
+            opacity: 0.5;
+            animation: drift var(--d) ease-in-out infinite alternate;
+        }
+        @keyframes drift {
+            0% { transform: translateY(0) scale(0.9) rotate(0deg); }
+            100% { transform: translateY(-60px) scale(1.3) rotate(25deg); }
+        }
+
+        /* Sparkle Trails */
+        .custom-sparkle {
+            position: fixed;
+            pointer-events: none;
+            z-index: 1000;
+            animation: dissipate 0.9s forwards cubic-bezier(0.12, 0.8, 0.33, 1.25);
+        }
+        @keyframes dissipate {
+            0% { transform: translate(0,0) scale(1.8) rotate(0deg); opacity: 1; filter: drop-shadow(0 0 12px currentColor); }
+            100% { transform: translate(var(--x), var(--y)) scale(0) rotate(360deg); opacity: 0; }
+        }
+
+        /* Princess Progress Bar Glow */
+        .glow-bar {
+            box-shadow: 0 0 20px #f472b6, 0 0 5px #fcd34d;
+        }
+
+        /* Pulsing Heart Buttons */
+        .heart-pulse-btn {
+            animation: heartPulse 2s infinite;
+        }
+        @keyframes heartPulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        /* Claw Machine Styles */
+        .claw-arm {
+            transition: transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+        .alien-bounce {
+            animation: alienWiggle 2s ease-in-out infinite alternate;
+        }
+        @keyframes alienWiggle {
+            0% { transform: translateY(0) scaleX(1); }
+            100% { transform: translateY(-6px) scaleX(1.05); }
+        }
+    </style>
+</head>
+<body class="selection:bg-pink-300/60">
+
+    <!-- AUDIO ENGINE SYNTH TRACKS -->
+    <script>
+        const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        function synthTone(freq, type = 'sine', duration = 1.0, gainStart = 0.05) {
+            if (audioCtx.state === 'suspended') audioCtx.resume();
+            const osc = audioCtx.createOscillator();
+            const gainNode = audioCtx.createGain();
+            osc.type = type;
+            osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+            gainNode.gain.setValueAtTime(gainStart, audioCtx.currentTime);
+            gainNode.gain.exponentialRampToValueAtTime(0.00001, audioCtx.currentTime + duration);
+            osc.connect(gainNode);
+            gainNode.connect(audioCtx.destination);
+            osc.start();
+            osc.stop(audioCtx.currentTime + duration);
+        }
+        function playChime() {
+            [523.25, 659.25, 783.99, 1046.50, 1318.51].forEach((f, idx) => {
+                setTimeout(() => synthTone(f, 'sine', 1.0, 0.04), idx * 60);
+            });
+        }
+        function playHarpPluck() {
+            [261.63, 329.63, 392.00, 523.25].forEach((f, idx) => {
+                setTimeout(() => synthTone(f, 'sine', 0.5, 0.03), idx * 40);
+            });
+        }
+        function playAmbientMelody() {
+            const sequence = [523.25, 659.25, 783.99, 880.00, 1046.50, 1318.51];
+            sequence.forEach((f, idx) => {
+                setTimeout(() => synthTone(f, 'sine', 1.5, 0.03), idx * 180);
+            });
+        }
+    </script>
+
+    <!-- INTRO REVEAL GATEWAY -->
+    <div id="gatekeeper" class="fixed inset-0 bg-[#12011c] z-50 flex flex-col items-center justify-center p-4 transition-all duration-1000">
+        <div class="w-full max-w-lg text-center space-y-8 bg-gradient-to-b from-purple-950/50 via-pink-950/40 to-black border-4 border-pink-400 p-10 rounded-[4rem] shadow-2xl relative overflow-hidden">
+            <div class="absolute -top-16 -left-16 w-48 h-48 bg-pink-400/30 rounded-full blur-3xl animate-pulse"></div>
+            <div class="absolute -bottom-16 -right-16 w-48 h-48 bg-amber-300/20 rounded-full blur-3xl animate-pulse"></div>
+            
+            <div class="relative inline-block scale-125">
+                <span class="text-7xl inline-block animate-bounce duration-[2s]">👑</span>
+                <span class="absolute top-0 right-0 text-3xl animate-ping text-pink-300">💖</span>
+            </div>
+            
+            <div class="space-y-2">
+                <h1 class="font-tangled text-3xl font-black tracking-widest text-transparent bg-clip-text bg-gradient-to-r from-pink-300 via-amber-200 to-sky-200 drop-shadow-md">
+                    DISNEY
+                </h1>
+                <p class="text-[12px] uppercase tracking-[0.4em] text-pink-300 font-semibold">Princess Storybook </p>
+            </div>
+            
+            <p class="text-sm text-pink-100/90 leading-relaxed px-2">
+                Hi beautiful! I custom-coded this ultimate magical wonderland entirely from scratch just to show you how infinitely special you are to me. I have added some worlds but hoping to add more over time. You are the smartest, prettiest, and most incredible 💖
+            </p>
+            
+            <div class="space-y-4 pt-2 max-w-sm mx-auto">
+                <input type="text" id="username-input" placeholder="Type your beautiful name, my princess..." 
+                       class="w-full bg-black/60 border-2 border-pink-400 focus:border-pink-300 rounded-2xl px-6 py-4 text-center font-semibold outline-none text-white transition-all text-sm placeholder:text-pink-300/40 tracking-wider shadow-inner">
+                <button onclick="unlockEngine()" 
+                        class="w-full bg-gradient-to-r from-pink-400 via-purple-500 via-pink-400 to-amber-300 text-white font-bold py-4 rounded-2xl shadow-lg active:scale-[0.97] transition-all tracking-wider text-sm uppercase border-b-4 border-black/40 heart-pulse-btn">
+                    Enter Your Fairytale Kingdom ✨
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN PORTAL APPLICATION -->
+    <div id="universe-portal" class="hidden opacity-0 transition-all duration-1000 relative z-20">
+        
+        <!-- HUD DASHBOARD CONTROL -->
+        <nav class="fixed top-4 left-1/2 -translate-x-1/2 bg-black/80 border-2 border-pink-400/40 backdrop-blur-3xl px-6 py-3 rounded-full z-40 shadow-2xl flex items-center justify-between w-[94%] max-w-3xl text-xs">
+            <div class="flex items-center gap-2 min-w-0">
+                <span class="text-xl animate-bounce text-pink-300">💝</span>
+                <span class="font-semibold text-[13px] text-pink-200 tracking-wide truncate">
+                    My Beautiful Princess: <span id="hud-user" class="text-amber-200 font-bold">👑</span>
+                </span>
+            </div>
+            <div class="flex items-center gap-2">
+                <button onclick="playAmbientMelody()" class="bg-pink-500/20 border border-pink-400/40 hover:bg-pink-500/30 active:scale-95 px-3 py-1.5 rounded-full text-[10px] font-bold tracking-wider uppercase transition-all text-pink-200 flex items-center gap-1">🎵 Music</button>
+                <div class="bg-pink-400/30 border border-pink-300/60 px-3 py-1.5 rounded-full text-amber-200 font-bold text-xs whitespace-nowrap glow-bar">
+                    👑 Crowns: <span id="hud-progress">0/12</span>
+                </div>
+            </div>
+        </nav>
+
+        <!-- INTRO CHRONICLE HERO -->
+        <section class="min-h-screen flex flex-col items-center justify-center text-center px-6 relative overflow-hidden bg-gradient-to-b from-[#12011c] via-[#2d0b4e] to-[#510c5f]">
+            <div class="absolute inset-0 opacity-30 pointer-events-none bg-[radial-gradient(#f472b6_1.5px,transparent_1.5px)] [background-size:20px_20px]"></div>
+            
+            <header class="max-w-2xl mx-auto mb-10 space-y-4 relative z-10 pt-16">
+                <span class="text-xs font-bold tracking-[0.3em] text-pink-300 block uppercase">✨ UNLOCK ALL THE LOVE STORIES ✨</span>
+                <h2 class="font-tangled text-4xl md:text-5xl font-black tracking-wide text-transparent bg-clip-text bg-gradient-to-b from-white via-pink-100 to-amber-100 drop-shadow-lg">The Castle Courtyard</h2>
+                <p class="text-sm text-pink-100/90 max-w-md mx-auto leading-relaxed">
+                    Twelve magical fairytale realms are waiting for you! Collect your princess crown pieces, and open my secret letters at the end.
+                </p>
+            </header>
+
+            <!-- TRIPLE SYMPATHETIC CAPSULES -->
+            <div class="max-w-xl w-full bg-black/50 border-2 border-pink-400/40 backdrop-blur-3xl rounded-[3rem] p-8 text-center shadow-2xl relative z-10 space-y-5 transform rotate-1">
+                <span class="text-xs font-bold tracking-[0.2em] text-pink-300 block uppercase">🌸 Sweet Notes For You 🌸</span>
+                <div class="flex justify-center gap-4">
+                    <button onclick="readCapsule(0)" class="w-16 h-14 bg-gradient-to-tr from-pink-400/30 to-purple-400/30 hover:scale-105 border-2 border-pink-300/50 rounded-2xl text-2xl active:scale-95 transition-all shadow-md">🌸</button>
+                    <button onclick="readCapsule(1)" class="w-16 h-14 bg-gradient-to-tr from-purple-400/30 to-rose-400/30 hover:scale-105 border-2 border-purple-300/50 rounded-2xl text-2xl active:scale-95 transition-all shadow-md">👑</button>
+                    <button onclick="readCapsule(2)" class="w-16 h-14 bg-gradient-to-tr from-rose-400/30 to-amber-400/30 hover:scale-105 border-2 border-rose-300/50 rounded-2xl text-2xl active:scale-95 transition-all shadow-md">💝</button>
+                </div>
+                <p id="capsule-text" class="hidden text-sm text-pink-100 bg-purple-950/60 p-5 rounded-2xl border border-pink-400/30 leading-relaxed italic transition-all duration-500 shadow-inner text-left"></p>
+            </div>
+
+            <div class="mt-12 animate-bounce flex flex-col items-center gap-1 font-bold text-xs text-pink-300 tracking-wider opacity-90">
+                <span>SCROLL INTO THE EXPANDED STORYBOOKS</span>
+                <span class="text-xl">👇</span>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             REALMS ASSEMBLY (ALL EXPANDED EXTREME EDITION)
+             ========================================================= -->
+
+        <!-- 1. TANGLED: LANTERN GRID -->
+        <section id="realm-tangled" class="realm-container">
+            <span class="ambient-particle text-8xl" style="--d:7s; top:10%; left:5%;">☀️</span>
+            <div class="realm-frame frame-tangled">
+                <div class="flex justify-between items-center text-[11px] font-bold tracking-wider text-amber-300 uppercase mb-3">
+                    <span class="font-tangled">Rapunzel's Corona Sky</span>
+                    <span id="badge-tangled" class="bg-black/40 px-3 py-1 rounded-full text-pink-200">Locked</span>
+                </div>
+                <h3 class="font-tangled text-2xl font-black text-amber-100 mb-2">The Night of Floating Lanterns 🏮</h3>
+                <p class="text-xs text-pink-100/80 leading-relaxed mb-6">Tap all six magical sky-lanterns to lift the fog, unveil the gorgeous palace crest, and light up our night sky!</p>
+                
+                <div class="grid grid-cols-3 gap-3 bg-black/40 p-4 rounded-2xl border border-purple-400/40 mb-4">
+                    <button onclick="pressLantern(this)" class="h-16 bg-white/5 rounded-xl border border-white/10 text-2xl transition-all active:scale-75 hover:bg-amber-400/20">✨</button>
+                    <button onclick="pressLantern(this)" class="h-16 bg-white/5 rounded-xl border border-white/10 text-2xl transition-all active:scale-75 hover:bg-amber-400/20">✨</button>
+                    <button onclick="pressLantern(this)" class="h-16 bg-white/5 rounded-xl border border-white/10 text-2xl transition-all active:scale-75 hover:bg-amber-400/20">✨</button>
+                    <button onclick="pressLantern(this)" class="h-16 bg-white/5 rounded-xl border border-white/10 text-2xl transition-all active:scale-75 hover:bg-amber-400/20">✨</button>
+                    <button onclick="pressLantern(this)" class="h-16 bg-white/5 rounded-xl border border-white/10 text-2xl transition-all active:scale-75 hover:bg-amber-400/20">✨</button>
+                    <button onclick="pressLantern(this)" class="h-16 bg-white/5 rounded-xl border border-white/10 text-2xl transition-all active:scale-75 hover:bg-amber-400/20">✨</button>
+                </div>
+                <p id="out-tangled" class="hidden text-xs text-center text-amber-300 bg-amber-400/10 p-4 rounded-xl border border-amber-400/30 font-semibold leading-relaxed"></p>
+            </div>
+        </section>
+
+        <!-- 2. STITCH: ANGEL & LILO SURF -->
+        <section id="realm-stitch" class="realm-container">
+            <span class="ambient-particle text-7xl" style="--d:5s; top:25%; right:5%;">🌺</span>
+            <div class="realm-frame frame-stitch">
+                <div class="flex justify-between items-center text-[11px] font-bold tracking-wider text-pink-200 uppercase mb-3">
+                    <span>Angel & Lilo's Beach Concert</span>
+                    <span id="badge-stitch" class="bg-black/40 px-3 py-1 rounded-full text-pink-200">Locked</span>
+                </div>
+                <h3 class="text-2xl font-black text-pink-100 mb-2">Angel's Love Song Ukulele 🌸</h3>
+                <p class="text-xs text-pink-100/80 leading-relaxed mb-6">Strum all four of Angel & Stitch's sweet musical strings to harmonize their cozy, beachy island song!</p>
+                
+                <div class="space-y-3 bg-black/40 p-4 rounded-2xl border border-pink-400/40 mb-4">
+                    <div onclick="pluckWire(this, 1)" class="h-12 bg-white/5 border-l-4 border-pink-400 rounded-r-lg flex items-center justify-between px-4 text-xs cursor-pointer transition-all hover:bg-pink-400/20 active:scale-95"><span>[Pastel Pink String - Boojiboo]</span><span class="text-xl">💝</span></div>
+                    <div onclick="pluckWire(this, 2) " class="h-12 bg-white/5 border-l-4 border-purple-400 rounded-r-lg flex items-center justify-between px-4 text-xs cursor-pointer transition-all hover:bg-purple-400/20 active:scale-95"><span>[Ohana Harmony String - Family]</span><span class="text-xl">🌺</span></div>
+                    <div onclick="pluckWire(this, 3)" class="h-12 bg-white/5 border-l-4 border-amber-300 rounded-r-lg flex items-center justify-between px-4 text-xs cursor-pointer transition-all hover:bg-amber-300/20 active:scale-95"><span>[Sweet Aloha String - Sunset]</span><span class="text-xl">🎵</span></div>
+                    <div onclick="pluckWire(this, 4)" class="h-12 bg-white/5 border-l-4 border-sky-400 rounded-r-lg flex items-center justify-between px-4 text-xs cursor-pointer transition-all hover:bg-sky-400/20 active:scale-95"><span>[Experiment 624 Theme String]</span><span class="text-xl">✨</span></div>
+                </div>
+                <p id="out-stitch" class="hidden text-xs text-center text-pink-300 bg-pink-400/10 p-4 rounded-xl border border-pink-400/30 font-semibold"></p>
+            </div>
+        </section>
+
+        <!-- 3. FINDING NEMO: BIOLUMINESCENT PEARL POPPER -->
+        <section id="realm-nemo" class="realm-container">
+            <span class="ambient-particle text-7xl" style="--d:9s; bottom:20%; left:8%;">🐚</span>
+            <div class="realm-frame frame-nemo">
+                <div class="flex justify-between items-center text-[11px] font-bold tracking-wider text-sky-300 uppercase mb-3">
+                    <span>Coral Reef Lagoon </span>
+                    <span id="badge-nemo" class="bg-black/40 px-3 py-1 rounded-full text-pink-200">Locked</span>
+                </div>
+                <h3 class="text-2xl font-black text-sky-100 mb-2">Squirt's Pearl Gathering 🦪</h3>
+                <p class="text-xs text-sky-100/80 leading-relaxed mb-6">Click below to scatter a giant cluster of glowing pink sea pearls, then pop them all to guide the baby sea turtles through the current</p>
+                
+                <div id="nemo-cluster" class="min-h-[150px] bg-black/40 p-4 rounded-2xl border border-sky-400/40 flex flex-wrap gap-4 items-center justify-center mb-4">
+                    <button onclick="injectNemoNodes()" class="bg-gradient-to-r from-pink-400 via-purple-500 to-sky-400 text-white font-bold text-xs tracking-wider uppercase px-6 py-3.5 rounded-xl transition-all shadow-md active:scale-95 border-b-4 border-black/40">Release 8 Sea Pearls! 🌊</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. EMPEROR'S NEW GROOVE: MAXI GOLDEN LUXURY EDITION (HER ULTIMATE FAVORITE) -->
+        <section id="realm-groove" class="realm-container">
+            <div class="realm-frame frame-groove">
+                <div class="flex justify-between items-center text-[11px] font-bold tracking-wider text-pink-200 uppercase mb-3">
+                    <span class="font-groove text-xl text-amber-200 animate-pulse">👑 KUZCO'S SUPREME IMPERIAL PALACE 👑</span>
+                    <span id="badge-groove" class="bg-black/40 px-3 py-1 rounded-full text-pink-200">Locked</span>
+                </div>
+                <h3 class="font-groove text-4xl font-black text-white text-center mb-2">PULL THE LEVER, KRONK! 🚨</h3>
+                <p class="text-xs text-pink-100/90 text-center leading-relaxed mb-4">
+                    "Oh, intermediate chemistry labs!" Mix the ultimate magical pink poison potion. Tap the button right when the slider hits the flashing pink **Boom Baby** sweet-spot zone!
+                </p>
+
+                <!-- Step 1: The Lever Game -->
+                <div class="bg-black/50 p-6 rounded-2xl border border-pink-400/40 flex flex-col items-center mb-4">
+                    <div class="w-full bg-purple-950/80 h-7 rounded-full relative overflow-hidden border-2 border-pink-300/50 mb-6 shadow-inner">
+                        <div class="absolute bg-gradient-to-r from-pink-500 via-amber-200 to-pink-500 h-full w-[20%] left-[40%] border-x-2 border-white animate-pulse"></div>
+                        <div id="groove-node" class="absolute w-6 h-full bg-white shadow-[0_0_15px_#fff] rounded-full left-0"></div>
+                    </div>
+                    <button onclick="pullLabLever()" class="bg-gradient-to-r from-pink-500 via-purple-600 via-rose-500 to-pink-500 text-white font-bold text-xs tracking-wider uppercase px-8 py-4 rounded-xl transition-all active:scale-95 border-b-4 border-black/50 heart-pulse-btn">
+                        PULL THE LEVER! 🧪
+                    </button>
+                    <p id="out-groove" class="text-xs mt-4 text-pink-300 min-h-[16px] text-center font-semibold leading-relaxed"></p>
+                </div>
+
+                <!-- Step 2: Extended Character Quote Selector -->
+                <div class="bg-purple-950/50 p-5 rounded-2xl border border-pink-300/30 space-y-4">
+                    <span class="text-[11px] font-bold tracking-widest text-amber-300 uppercase block text-center">💬 Select a character to play a real movie quote:</span>
+                    <div class="grid grid-cols-3 gap-2">
+                        <button onclick="playKuzcoQuote('kuzco')" class="bg-pink-500/20 hover:bg-pink-500/40 border border-pink-400/30 py-3 rounded-xl text-xs font-bold transition-all active:scale-90 text-pink-200">🦙 Kuzco</button>
+                        <button onclick="playKuzcoQuote('kronk')" class="bg-purple-500/20 hover:bg-purple-500/40 border border-purple-400/30 py-3 rounded-xl text-xs font-bold transition-all active:scale-90 text-purple-200">🥖 Kronk</button>
+                        <button onclick="playKuzcoQuote('yzma')" class="bg-rose-500/20 hover:bg-rose-500/40 border border-rose-400/30 py-3 rounded-xl text-xs font-bold transition-all active:scale-90 text-rose-200">🧪 Yzma</button>
+                    </div>
+                    <p id="quote-display" class="text-xs italic text-amber-100 text-center min-h-[44px] bg-black/30 p-3 rounded-xl border border-white/5 leading-relaxed"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. PIRATES: COMPASS -->
+        <section id="realm-pirates" class="realm-container">
+            <span class="ambient-particle text-8xl" style="--d:10s; bottom:5%; right:10%;">⭐️</span>
+            <div class="realm-frame frame-pirates">
+                <div class="flex justify-between items-center text-[11px] font-bold tracking-wider text-amber-300 uppercase mb-3">
+                    <span class="font-pirates tracking-wider text-base">Seven Seas Navigation</span>
+                    <span id="badge-pirates" class="bg-black/40 px-3 py-1 rounded-full text-pink-200">Locked</span>
+                </div>
+                <h3 class="font-pirates text-3xl font-black text-amber-200 tracking-wider mb-2">Elizabeth's Golden Compass 🧭</h3>
+                <p class="text-xs text-pink-100/80 leading-relaxed mb-6">This magical compass doesn't point north... it spins wild and points directly to what you desire most in the cosmos!</p>
+                
+                <div class="bg-black/40 p-6 rounded-2xl border border-amber-400/40 flex flex-col items-center justify-center space-y-4 mb-4">
+                    <div id="compass-wheel" class="w-24 h-24 bg-purple-950/40 border-4 border-amber-300 rounded-full flex items-center justify-center text-6xl transition-transform duration-[2.5s] cubic-bezier(0.19, 1, 0.22, 1) filter drop-shadow(0 0 12px rgba(251,191,36,0.5))">🧭</div>
+                    <button onclick="engageCompass()" class="bg-gradient-to-r from-pink-400 via-amber-400 to-purple-500 text-white border border-pink-300/40 font-bold text-xs tracking-wider uppercase px-6 py-3.5 rounded-xl transition-all active:scale-95">Spin the Compass Dial! 🎀</button>
+                    <p id="out-pirates" class="text-xs text-center text-amber-200 font-semibold italic min-h-[16px] px-2 leading-relaxed"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. MOANA: CANOE WAYFINDING -->
+        <section id="realm-moana" class="realm-container">
+            <div class="realm-frame frame-moana">
+                <div class="flex justify-between items-center text-[11px] font-bold tracking-wider text-emerald-300 uppercase mb-3">
+                    <span>Ancient Ocean Wayfinder</span>
+                    <span id="badge-moana" class="bg-black/40 px-3 py-1 rounded-full text-pink-200">Locked</span>
+                </div>
+                <h3 class="text-2xl font-black text-emerald-100 mb-2">The Heart of Te Fiti ⛵</h3>
+                <p class="text-xs text-pink-100/80 leading-relaxed mb-6">Steer Moana's little canoe across multiple reef positions to safely place the glowing spiral heart back where it belongs!</p>
+                
+                <div class="bg-black/40 p-6 rounded-2xl border border-emerald-400/40 flex flex-col items-center space-y-4 mb-4">
+                    <div class="flex items-center justify-between w-full max-w-sm gap-4">
+                        <button onclick="steerVessel('left')" class="bg-emerald-950 border border-pink-400/40 px-4 py-3 rounded-xl active:scale-90 transition-all font-bold text-xs text-pink-200">◀ LEFT</button>
+                        <div class="flex-1 h-16 bg-slate-950 rounded-2xl relative border border-emerald-400/40 overflow-hidden shadow-inner">
+                            <span id="vessel-node" class="absolute left-[40%] bottom-2 text-3xl transition-all duration-300">⛵</span>
+                            <span id="reef-target" class="absolute right-4 top-4 text-xl animate-ping text-emerald-300">🌀</span>
+                        </div>
+                        <button onclick="steerVessel('right')" class="bg-emerald-950 border border-emerald-400/40 px-4 py-3 rounded-xl active:scale-90 transition-all font-bold text-xs text-emerald-200">RIGHT ▶</button>
+                    </div>
+                    <p id="out-moana" class="text-xs text-emerald-300 font-semibold text-center min-h-[16px]">Guide our ship safely across the open crystal tides.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. TOY STORY: REFACTORED DELUXE PIZZA PLANET CLAW MACHINE -->
+        <section id="realm-toystory" class="realm-container">
+            <div class="realm-frame frame-toystory">
+                <div class="flex justify-between items-center text-[11px] font-bold tracking-wider text-sky-400 uppercase mb-3">
+                    <span>Pizza Planet Space Arcade</span>
+                    <span id="badge-toystory" class="bg-black/40 px-3 py-1 rounded-full text-pink-200">Locked</span>
+                </div>
+                <h3 class="text-2xl font-black text-white mb-2">THE CLAWWWWW! 🚀</h3>
+                <p class="text-xs text-sky-200/90 leading-relaxed mb-4">
+                    Use the navigation arcade pads to precisely line up the crane directly over the green prize alien! The target alien hops around to mix things up!
+                </p>
+                
+                <div class="bg-slate-950 p-6 rounded-2xl border border-sky-500/40 flex flex-col items-center mb-4 space-y-4 relative">
+                    <!-- Crane Display View -->
+                    <div class="w-full h-36 bg-purple-950/60 relative border border-sky-400/30 rounded-xl overflow-hidden shadow-inner">
+                        <!-- Claw Arm Cable Line -->
+                        <div id="claw-cable" class="absolute top-0 w-1 bg-sky-300 h-8 left-1/2 -translate-x-1/2 transition-all"></div>
+                        <!-- Claw Machine Grabber Head -->
+                        <div id="claw-head" class="absolute top-8 text-3xl left-1/2 -translate-x-1/2 transition-all duration-300 claw-arm">🏗️</div>
+                        
+                        <!-- Row of Alien Targets -->
+                        <div class="absolute bottom-2 left-0 right-0 flex justify-around px-2">
+                            <span id="alien-0" class="text-2xl opacity-40 transition-all duration-300">👽</span>
+                            <span id="alien-1" class="text-3xl alien-bounce filter drop-shadow-[0_0_8px_rgba(52,211,153,0.6)] transition-all duration-300">💚</span>
+                            <span id="alien-2" class="text-2xl opacity-40 transition-all duration-300">👽</span>
+                        </div>
+                    </div>
+
+                    <!-- Left / Right Arcade Control Pad -->
+                    <div class="flex gap-3 w-full justify-center">
+                        <button onclick="shiftClaw(-1)" class="bg-sky-950 hover:bg-sky-900 border border-sky-400 text-sky-200 px-5 py-3 rounded-xl font-bold active:scale-90 transition-all text-xs">◀ GO LEFT</button>
+                        <button onclick="executeClawDrop()" class="bg-gradient-to-r from-pink-500 to-sky-500 text-white font-black px-6 py-3 rounded-xl text-xs tracking-wider uppercase active:scale-95 transition-all shadow-md">DROP CLAW! 👾</button>
+                        <button onclick="shiftClaw(1)" class="bg-sky-950 hover:bg-sky-900 border border-sky-400 text-sky-200 px-5 py-3 rounded-xl font-bold active:scale-90 transition-all text-xs">GO RIGHT ▶</button>
+                    </div>
+                    <p id="out-toystory" class="text-xs text-sky-300 font-bold text-center min-h-[16px] leading-relaxed"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. MONSTERS: BOO'S FLOWER DOOR -->
+        <section id="realm-monsters" class="realm-container">
+            <span class="ambient-particle text-7xl" style="--d:6s; top:15%; left:12%;">🌸</span>
+            <div class="realm-frame frame-monsters">
+                <div class="flex justify-between items-center text-[11px] font-bold tracking-wider text-pink-200 uppercase mb-3">
+                    <span>Monstropolis Vault Corridor</span>
+                    <span id="badge-monsters" class="bg-black/40 px-3 py-1 rounded-full text-pink-200">Locked</span>
+                </div>
+                <h3 class="text-2xl font-black text-pink-100 mb-2">Boo's Pink Flower Door 🚪</h3>
+                <p class="text-xs text-pink-100/80 leading-relaxed mb-6">Find and unlock Boo's specific custom pink flower door hidden inside the giant moving door warehouse vault!</p>
+                
+                <div class="bg-black/40 p-6 rounded-2xl border border-pink-400/40 flex flex-col items-center mb-4 space-y-4">
+                    <div class="flex gap-3 justify-center w-full">
+                        <button onclick="pingDoor(1)" class="w-14 h-22 bg-gradient-to-b from-purple-900/20 to-black/60 border border-purple-400/40 rounded-xl text-3xl active:scale-75 transition-all shadow-md">🚪</button>
+                        <button onclick="pingDoor(2)" class="w-14 h-22 bg-gradient-to-b from-pink-900/30 to-black/60 border-2 border-pink-400 rounded-xl text-3xl active:scale-75 transition-all shadow-md">🌸</button>
+                        <button onclick="pingDoor(3)" class="w-14 h-22 bg-gradient-to-b from-purple-950/20 to-black/60 border border-purple-500/30 rounded-xl text-3xl active:scale-75 transition-all shadow-md">🚪</button>
+                        <button onclick="pingDoor(4)" class="w-14 h-22 bg-gradient-to-b from-slate-900/40 to-black/60 border border-slate-600/30 rounded-xl text-3xl active:scale-75 transition-all shadow-md">🚪</button>
+                    </div>
+                    <p id="out-monsters" class="text-xs text-pink-300 font-semibold text-center min-h-[16px]">Pick a cute flower door to scan the laugh files inside.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. CINDERELLA: GLASS SLIPPER MIDNIGHT CLOCK -->
+        <section id="realm-cinderella" class="realm-container">
+            <div class="realm-frame frame-cinderella">
+                <div class="flex justify-between items-center text-[11px] font-bold tracking-wider text-sky-200 uppercase mb-3">
+                    <span class="font-royal">Château Courtyard Clock</span>
+                    <span id="badge-cinderella" class="bg-black/40 px-3 py-1 rounded-full text-pink-200">Locked</span>
+                </div>
+                <h3 class="font-royal text-2xl font-black text-sky-100 mb-2">The Glass Slipper Trial 👡</h3>
+                <p class="text-xs text-sky-100/80 leading-relaxed mb-6">Tap the button to step into the crystal shoe right at the exact midnight chime before the fairy godmother spell fades away!</p>
+                
+                <div class="bg-black/40 p-6 rounded-2xl border border-sky-400/40 flex flex-col items-center mb-4 space-y-4">
+                    <div id="chrono-clock" class="text-3xl font-mono font-black tracking-widest text-sky-300 animate-pulse filter drop-shadow-[0_0_8px_rgba(56,189,248,0.5)]">11:59:51 PM</div>
+                    <button onclick="syncSlipper()" class="bg-gradient-to-r from-pink-400 to-sky-400 text-white font-bold text-xs tracking-wider uppercase px-6 py-3.5 rounded-xl transition-all active:scale-95">Try on the Slipper! ✨</button>
+                    <p id="out-cinderella" class="text-xs text-sky-200 font-semibold text-center min-h-[16px] italic"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. BEAUTY: THE ENCHANTED ROSE -->
+        <section id="realm-beauty" class="realm-container">
+            <span class="ambient-particle text-7xl" style="--d:8s; bottom:15%; left:5%;">🌹</span>
+            <div class="realm-frame frame-beauty">
+                <div class="flex justify-between items-center text-[11px] font-bold tracking-wider text-rose-300 uppercase mb-3">
+                    <span class="font-gothic">The Forbidden Conservatory</span>
+                    <span id="badge-beauty" class="bg-black/40 px-3 py-1 rounded-full text-pink-200">Locked</span>
+                </div>
+                <h3 class="font-gothic text-2xl font-black text-rose-100 mb-2">The Enchanted Rose Jar 🌹</h3>
+                <p class="text-xs text-pink-100/80 leading-relaxed mb-6">Cast multiple layers of magical fairy dust onto the rose dome jar to protect the falling petals and secure the castle's true form!</p>
+                
+                <div class="bg-black/40 p-6 rounded-2xl border border-rose-400/40 flex flex-col items-center mb-4 space-y-4">
+                    <div id="rose-sigil" class="text-6xl filter drop-shadow-[0_0_15px_rgba(251,113,133,0.7)] transition-all duration-700 animate-pulse">🥀</div>
+                    <div class="w-full bg-black/40 h-2 rounded-full overflow-hidden"><div id="rose-bar" class="w-0 h-full bg-gradient-to-r from-rose-500 to-pink-400 transition-all"></div></div>
+                    <button onclick="energizeRose()" class="bg-gradient-to-r from-rose-400 via-pink-500 to-amber-300 text-white font-bold text-xs tracking-wider uppercase px-6 py-3.5 rounded-xl transition-all active:scale-95">Sprinkle Fairy Dust! 🏰</button>
+                    <p id="out-beauty" class="text-xs text-rose-300 font-semibold text-center min-h-[16px] italic"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 11. ALADDIN: MAGIC LAMP FLIGHT -->
+        <section id="realm-aladdin" class="realm-container">
+            <div class="realm-frame frame-aladdin">
+                <div class="flex justify-between items-center text-[11px] font-bold tracking-wider text-pink-200 uppercase mb-3">
+                    <span>Agrabah Starlit Balcony</span>
+                    <span id="badge-aladdin" class="bg-black/40 px-3 py-1 rounded-full text-pink-200">Locked</span>
+                </div>
+                <h3 class="text-2xl font-black text-pink-100 mb-2">The Magic Carpet Flight 🌌</h3>
+                <p class="text-xs text-pink-100/80 leading-relaxed mb-6">Rub Princess Jasmine's ancient golden lamp continuously to summon the magic carpet for an interstellar flight across the stars!</p>
+                
+                <div class="bg-black/40 p-6 rounded-2xl border border-pink-400/40 flex flex-col items-center mb-4 space-y-4">
+                    <div id="lamp-sigil" class="text-5xl transition-all duration-500 filter drop-shadow-[0_0_10px_rgba(244,114,182,0.5)]">🪔</div>
+                    <div class="text-[10px] uppercase text-pink-300 font-bold tracking-wider">Rub Count: <span id="rub-count">0</span>/3</div>
+                    <button onclick="rubLampMechanism()" class="bg-gradient-to-r from-pink-400 to-purple-500 text-white font-bold text-xs tracking-wider uppercase px-6 py-3.5 rounded-xl transition-all active:scale-95">Rub the Magic Lamp! ✨</button>
+                    <p id="out-aladdin" class="text-xs text-pink-300 font-semibold text-center min-h-[16px] italic"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 12. FROZEN: ELSA'S ICE FORTRESS -->
+        <section id="realm-frozen" class="realm-container">
+            <span class="ambient-particle text-8xl" style="--d:12s; top:10%; right:5%;">❄️</span>
+            <div class="realm-frame frame-frozen">
+                <div class="flex justify-between items-center text-[11px] font-bold tracking-wider text-sky-200 uppercase mb-3">
+                    <span>North Mountain Ice Peak</span>
+                    <span id="badge-frozen" class="bg-black/40 px-3 py-1 rounded-full text-pink-200">Locked</span>
+                </div>
+                <h3 class="text-2xl font-black text-sky-100 mb-2">Elsa's Eternal Fractured Palace ❄️</h3>
+                <p class="text-xs text-sky-100/80 leading-relaxed mb-6">Touch and shatter the winter crystal below to assemble the glorious glacial frost spires together!</p>
+                
+                <div class="bg-black/40 p-6 rounded-2xl border border-sky-400/40 flex flex-col items-center mb-4 space-y-4">
+                    <div id="ice-crystal" class="text-5xl animate-spin text-sky-200 filter drop-shadow-[0_0_10px_rgba(56,189,248,0.5)]" style="animation-duration: 5s;">❄️</div>
+                    <button onclick="crystallizeIce()" class="bg-gradient-to-r from-sky-300 via-purple-500 to-pink-400 text-white font-bold text-xs tracking-wider uppercase px-6 py-3.5 rounded-xl transition-all active:scale-95">Let It Go! ⛄</button>
+                    <p id="out-frozen" class="text-xs text-sky-300 font-semibold text-center min-h-[16px]"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             END OF REALMS
+             ========================================================= -->
+
+        <!-- THE MEMORY VAULT / SCRAPBOOK -->
+        <section class="min-h-screen flex flex-col items-center justify-center bg-gradient-to-b from-[#510c5f] to-[#12011c] px-6 py-20">
+            <div class="max-w-4xl w-full bg-black/50 border-2 border-pink-400/40 backdrop-blur-3xl rounded-[3.5rem] p-10 text-center space-y-10 shadow-2xl relative">
+                <div class="space-y-2">
+                    <h3 class="font-tangled text-3xl font-black text-transparent bg-clip-text bg-gradient-to-r from-pink-300 via-amber-200 to-sky-200 drop-shadow-sm">The Princess Memory Vault</h3>
+                    <p class="text-xs md:text-sm text-pink-100/80 max-w-md mx-auto">
+                        Complete all 12 expanded interactions above to reveal your three premium heart vault slots!
+                    </p>
+                </div>
+                
+                <div class="flex justify-center gap-6 flex-wrap">
+                    <!-- Unit 1 -->
+                    <div id="vault-1" class="w-40 h-48 bg-purple-950/40 border-2 border-dashed border-pink-400/30 rounded-3xl flex flex-col items-center justify-center p-4 opacity-40 transition-all duration-700 -rotate-2 text-xs shadow-md">
+                        <span class="text-4xl mb-3">🔒</span>
+                        <span class="text-[10px] tracking-wider text-slate-400 font-bold uppercase">VALENTINE_I</span>
+                    </div>
+                    <!-- Unit 2 -->
+                    <div id="vault-2" class="w-40 h-48 bg-purple-950/40 border-2 border-dashed border-purple-400/30 rounded-3xl flex flex-col items-center justify-center p-4 opacity-40 transition-all duration-700 rotate-2 text-xs shadow-md">
+                        <span class="text-4xl mb-3">🔒</span>
+                        <span class="text-[10px] tracking-wider text-slate-400 font-bold uppercase">VALENTINE_II</span>
+                    </div>
+                    <!-- Unit 3 -->
+                    <div id="vault-3" class="w-40 h-48 bg-purple-950/40 border-2 border-dashed border-amber-400/30 rounded-3xl flex flex-col items-center justify-center p-4 opacity-40 transition-all duration-700 -rotate-1 text-xs shadow-md">
+                        <span class="text-4xl mb-3">🔒</span>
+                        <span class="text-[10px] tracking-wider text-slate-400 font-bold uppercase">VALENTINE_III</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- THE UNCONDITIONAL FINAL DECREE -->
+            <div id="terminal-manifesto" class="hidden scale-90 opacity-0 transition-all duration-1000 mt-16 bg-gradient-to-b from-purple-950/40 via-black/90 to-black border-4 border-pink-400 rounded-[3.5rem] p-8 md:p-12 text-center max-w-3xl w-full relative overflow-hidden shadow-2xl">
+                <div class="absolute inset-0 opacity-20 pointer-events-none bg-[radial-gradient(#ec4899_1.5px,transparent_1.5px)] [background-size:16px_16px]"></div>
+                
+                <div class="text-7xl inline-block filter drop-shadow-[0_0_20px_rgba(244,114,182,0.8)] mb-6 animate-bounce">👑</div>
+                <h3 class="font-tangled text-3xl md:text-4xl font-black text-transparent bg-clip-text bg-gradient-to-r from-white via-pink-200 to-amber-100 tracking-wide">MY WHOLE KINGDOM RECOVERED ❤️</h3>
+                
+                <div class="bg-purple-950/40 p-6 md:p-10 rounded-3xl border border-pink-400/40 max-w-xl mx-auto text-left space-y-5 shadow-2xl backdrop-blur-md">
+                    <p class="text-sm text-pink-300 font-bold tracking-wide uppercase">
+                        To the absolute prettiest, smartest, and most wonderful girl in the entire universe,
+                    </p>
+                    <p class="text-sm text-pink-100/90 leading-relaxed">
+                        You successfully finished every single interactive storybook because your mind is completely brilliant! But honestly? You have held the key to my whole heart right from the very beginning. I built this entire application just for you because regular words could never match how wildly special you are to me.
+                    </p>
+                    <p class="text-sm text-pink-100/90 leading-relaxed">
+                        You are my groove, my peace, my sweetest comfort, and my absolute favorite part of every single day. No matter where our fairytale takes us, I promise to stand by your side, make you laugh, and adore you with everything I have.
+                    </p>
+                    
+                    <!-- EXPLICIT ADORATION UPDATE MESSAGE -->
+                    <div class="border-t border-pink-400/30 pt-4 mt-2 bg-pink-500/10 p-4 rounded-xl">
+                        <p class="text-xs text-amber-200 font-bold uppercase tracking-wider mb-2">✨ A Special Note From Me to My Girl: ✨</p>
+                        <p class="text-xs text-pink-100 leading-relaxed">
+                            Every single section here represents a tiny piece of how much you mean to me. Getting to know the things you love, like, the things you laugh out loud at and even the things you hate i enjoy learning about. You bring so much life, light, and beautiful joy into my world, and I appreciate every little moment I get to share with you.
+                        </p>
+                    </div>
+
+                    <p class="font-tangled text-xl text-pink-300 text-right pt-4 tracking-wide font-black">
+                        
+                    </p>
+                </div>
+                
+                <div class="text-xs uppercase tracking-widest text-amber-300 font-bold pt-6"></div>
+            </div>
+
+            <footer class="text-center py-12 opacity-40 mt-12">
+                <p class="text-[11px] uppercase tracking-wider font-bold text-pink-300">Made with BLOOD, SWEAT, and love just for my girl ✨</p>
+            </footer>
+        </section>
+
+    </div>
+
+    <!-- MAIN CORE RUNTIME SYSTEM -->
+    <script>
+        let princessTitle = "Princess";
+        const loggedRealms = new Set();
+
+        // MASS DISSIPATING INTERACTIVE PARTICLES
+        document.addEventListener('pointerdown', (e) => {
+            const num = 14;
+            const items = ['✨', '🌸', '💖', '⭐', '🎀', '🎈', '👑', '🏰', '🧸', '💕', '❤️'];
+            const colors = ['#f472b6', '#c084fc', '#38bdf8', '#fcd34d', '#fda4af', '#ff4365'];
+            for(let i=0; i<num; i++) {
+                const node = document.createElement('div');
+                node.className = 'custom-sparkle text-2xl select-none';
+                node.innerText = items[Math.floor(Math.random() * items.length)];
+                node.style.left = e.clientX + 'px';
+                node.style.top = e.clientY + 'px';
+                node.style.color = colors[Math.floor(Math.random() * colors.length)];
+                
+                const vx = (Math.random() - 0.5) * 220 + 'px';
+                const vy = (Math.random() - 0.5) * 220 - 40 + 'px';
+                node.style.setProperty('--x', vx);
+                node.style.setProperty('--y', vy);
+                
+                document.body.appendChild(node);
+                setTimeout(() => node.remove(), 900);
+            }
+        });
+
+        // REVENUE STORAGE DATA CAPSULES
+        const analyticalNotes = [
+            "✨ Note #1: You have the most beautiful soul and the smartest mind I’ve ever known. Never forget how incredibly amazing you are! 💖",
+            "🌸 Note #2: I hope this little game brings a huge smile to your face today. Whenever you're stressed, remember I'm always right here cheering you on. 💕",
+            "💝 Note #3: You are my absolute favorite blessing. I appreciate you more than words can say! 🥰"
+        ];
+        function readCapsule(index) {
+            playChime();
+            const box = document.getElementById('capsule-text');
+            box.innerText = analyticalNotes[index];
+            box.classList.remove('hidden');
+        }
+
+        // FULL TERMINAL CELEBRATION
+        function launchGlobalConfetti() {
+            for(let i=0; i<150; i++) {
+                setTimeout(() => {
+                    const drop = document.createElement('div');
+                    drop.className = 'fixed top-[-40px] pointer-events-none z-[999] text-2xl select-none';
+                    drop.style.animation = 'fallEffect ' + (Math.random() * 2.5 + 2) + 's linear forwards';
+                    drop.innerText = ['🌸', '✨', '💖', '🌟', '👑', '🎀', '❄️', '💕', '🎵', '❤️'][Math.floor(Math.random() * 10)];
+                    drop.style.left = Math.random() * 100 + 'vw';
+                    document.body.appendChild(drop);
+                    setTimeout(() => drop.remove(), 4500);
+                }, i * 10);
+            }
+        }
+        
+        const styleSheet = document.styleSheets[0];
+        styleSheet.insertRule(`
+            @keyframes fallEffect {
+                0% { transform: translateY(0) rotate(0deg) scale(0.6); opacity: 1; }
+                50% { opacity: 1; }
+                100% { transform: translateY(115vh) rotate(720deg) scale(1.5); opacity: 0; }
+            }
+        `, styleSheet.cssRules.length);
+
+        // INITIAL GATE CONTROL
+        function unlockEngine() {
+            const txt = document.getElementById('username-input').value.trim();
+            if(!txt) {
+                document.getElementById('username-input').classList.add('border-pink-500');
+                return;
+            }
+            princessTitle = txt;
+            document.getElementById('hud-user').innerText = princessTitle;
+            playChime();
+            
+            document.getElementById('gatekeeper').classList.add('opacity-0', 'pointer-events-none');
+            document.getElementById('universe-portal').classList.remove('hidden');
+            setTimeout(() => {
+                document.getElementById('gatekeeper').remove();
+                document.getElementById('universe-portal').classList.add('opacity-100');
+                runInternalOscillators();
+            }, 700);
+        }
+
+        // STORY PROGRESS QUANTIFIER
+        function pushRealmSync(key) {
+            if(!loggedRealms.has(key)) {
+                loggedRealms.add(key);
+                const tag = document.getElementById(`badge-${key}`);
+                if(tag) {
+                    tag.innerText = "✓ CROWN PIECE UNLOCKED";
+                    tag.className = "text-pink-300 font-bold text-[11px] tracking-wider bg-pink-950/60 px-3 py-1 rounded-full border border-pink-400 animate-pulse";
+                }
+                document.getElementById('hud-progress').innerText = `${loggedRealms.size}/12`;
+                
+                if (loggedRealms.size === 4) {
+                    const block = document.getElementById('vault-1');
+                    block.innerHTML = `<span class="text-4xl mb-2">🌸</span><span class="text-[11px] font-bold text-pink-300 text-center tracking-wide">FAIRYTALE REVEALED</span>`;
+                    block.className = "w-40 h-48 bg-gradient-to-br from-pink-950/50 to-black border-2 border-pink-400 rounded-3xl flex flex-col items-center justify-center p-3 opacity-100 scale-105 transition-all shadow-2xl filter drop-shadow-[0_0_12px_rgba(244,114,182,0.5)]";
+                }
+                if (loggedRealms.size === 8) {
+                    const block = document.getElementById('vault-2');
+                    block.innerHTML = `<span class="text-4xl mb-2">🏰</span><span class="text-[11px] font-bold text-purple-300 text-center tracking-wide">FANTASIA UNLOCKED</span>`;
+                    block.className = "w-40 h-48 bg-gradient-to-br from-purple-950/50 to-black border-2 border-purple-400 rounded-3xl flex flex-col items-center justify-center p-3 opacity-100 scale-105 transition-all shadow-2xl filter drop-shadow-[0_0_12px_rgba(168,85,247,0.5)]";
+                }
+                
+                if(loggedRealms.size === 12) {
+                    const block = document.getElementById('vault-3');
+                    block.innerHTML = `<span class="text-4xl mb-2">💝</span><span class="text-[11px] font-bold text-amber-300 text-center tracking-wide">OHANA COMPLETE</span>`;
+                    block.className = "w-40 h-48 bg-gradient-to-br from-amber-950/50 to-black border-2 border-amber-300 rounded-3xl flex flex-col items-center justify-center p-3 opacity-100 scale-105 transition-all shadow-2xl filter drop-shadow-[0_0_12px_rgba(251,191,36,0.5)]";
+                    
+                    setTimeout(() => {
+                        launchGlobalConfetti();
+                        playChime();
+                        const card = document.getElementById('terminal-manifesto');
+                        card.classList.remove('hidden');
+                        setTimeout(() => card.classList.add('scale-100', 'opacity-100'), 50);
+                        card.scrollIntoView({ behavior: 'smooth' });
+                    }, 400);
+                }
+            }
+        }
+
+        // PHYSICAL PENDULUMS RUNTIME
+        function runInternalOscillators() {
+            let grovPos = 0; let grovDir = 1;
+            setInterval(() => {
+                grovPos += (grovDir * 4.6);
+                if(grovPos > 94 || grovPos < 0) grovDir *= -1;
+                const node = document.getElementById('groove-node');
+                if(node) node.style.left = grovPos + '%';
+            }, 25);
+
+            // Alien random jumper logic
+            setInterval(() => {
+                const rng = Math.floor(Math.random() * 3);
+                for(let i=0; i<3; i++) {
+                    const al = document.getElementById(`alien-${i}`);
+                    if(al) {
+                        if(i === rng) {
+                            al.innerText = '💚';
+                            al.className = 'text-3xl alien-bounce filter drop-shadow-[0_0_8px_rgba(52,211,153,0.6)] transition-all';
+                        } else {
+                            al.innerText = '👽';
+                            al.className = 'text-2xl opacity-45 transition-all';
+                        }
+                    }
+                }
+            }, 2400);
+        }
+
+        // --- REALM INTERACTIONS (ALL EXPANDED WITH MORE SUBSTANCE) ---
+        let litCounter = 0;
+        function pressLantern(element) {
+            if(element.innerText === '🏮') return;
+            synthTone(523.25, 'sine', 0.4, 0.04);
+            element.innerText = '🏮';
+            element.className = "h-16 bg-gradient-to-t from-pink-400/30 to-amber-300/10 rounded-xl border-2 border-pink-400 flex items-center justify-center animate-pulse text-3xl shadow-lg";
+            litCounter++;
+            if(litCounter === 6) {
+                const target = document.getElementById('out-tangled');
+                target.innerText = `☀️ All 6 Corona Sky Lanterns Released! "And at last I see the light, and it's like the sky is new... And it's warm and real and bright, and the world has somehow shifted."`;
+                target.classList.remove('hidden');
+                pushRealmSync('tangled');
+            }
+        }
+
+        let stringsPlucked = 0;
+        function pluckWire(el, index) {
+            playHarpPluck();
+            el.className = "h-12 bg-pink-500/20 border-l-4 border-pink-300 rounded-r-lg flex items-center justify-between px-4 text-xs cursor-pointer transition-all scale-[0.98] opacity-60";
+            stringsPlucked++;
+            if(stringsPlucked >= 4) {
+                const target = document.getElementById('out-stitch');
+                target.innerText = `💥 Full Harmony Formed! Angel & Stitch sing their sweet ukulele melody: "Ohana means family, family means nobody gets left behind or forgotten."`;
+                target.classList.remove('hidden');
+                pushRealmSync('stitch');
+            }
+        }
+
+        function injectNemoNodes() {
+            const root = document.getElementById('nemo-cluster');
+            root.innerHTML = '';
+            synthTone(440, 'sine', 0.4, 0.03);
+            for(let i=0; i<8; i++) {
+                const bubble = document.createElement('button');
+                bubble.innerText = '🌸';
+                bubble.className = 'w-11 h-11 rounded-full bg-gradient-to-tr from-pink-400/40 to-sky-300/40 border-2 border-pink-300 flex items-center justify-center text-lg transition-all active:scale-50 shadow-md animate-bounce';
+                bubble.style.animationDelay = (i * 0.08) + 's';
+                bubble.onclick = (e) => {
+                    e.stopPropagation();
+                    synthTone(880, 'sine', 0.15, 0.05);
+                    bubble.remove();
+                    if(root.querySelectorAll('button').length === 0) {
+                        root.innerHTML = `<p class="text-xs text-center text-pink-300 p-4 font-semibold leading-relaxed">💎 You rescued all the baby turtles! Dory and Crush smile: "When life gets you down, do you know what you've gotta do? Just keep swimming! Look at you, totally rocking the stream!"</p>`;
+                        pushRealmSync('nemo');
+                    }
+                };
+                root.appendChild(bubble);
+            }
+        }
+
+        // HER ULTIMATE FAVORITE: EMPEROR'S NEW GROOVE LABS
+        function pullLabLever() {
+            const node = document.getElementById('groove-node');
+            const target = document.getElementById('out-groove');
+            const pct = parseFloat(node.style.left);
+            if(pct >= 38 && pct <= 62) {
+                synthTone(587.33, 'sine', 0.6, 0.05);
+                target.innerText = `🎯 "BOOM BABY!" Perfect imperial chemistry execution! You pulled the right lever and mixed the magnificent pink superpower potion! Kronk is preparing spinach puffs to celebrate your brilliance!`;
+                target.className = "text-xs mt-4 text-emerald-300 font-bold bg-emerald-950/40 p-3 rounded-xl border border-emerald-500/30 leading-relaxed";
+                pushRealmSync('groove');
+            } else {
+                synthTone(120, 'sawtooth', 0.5, 0.06);
+                target.innerText = `🚨 "WRONG LEVERRRRR!" *Splash!* "Why do we even have that lever?!" You fell right into Yzma's alligator pit! Quick, climb back up and pull again!`;
+                target.className = "text-xs mt-4 text-pink-300 font-bold bg-pink-950/40 p-3 rounded-xl border border-pink-500/30 leading-relaxed";
+            }
+        }
+
+        const grooveQuotes = {
+            kuzco: [
+                "👑 \"Uh, let me guess. You have a great personality.\" — Kuzco",
+                "👑 \"Boom baby! Welcome to my world!\" — Kuzco",
+                "👑 \"No touchy! No touchy! No touch, no touch.\" — Kuzco",
+                "👑 \"You threw off my groove! ...I'm sorry, but you've thrown off the Emperor's groove.\" — Kuzco"
+            ],
+            kronk: [
+                "🥖 \"Oh, right. The poison. The poison for Kuzco, the poison chosen especially to kill Kuzco, Kuzco's poison... That poison?\" — Kronk",
+                "🥖 \"Squeak, squeakin, squeak, squeaker.\" (Translation: You are doing spectacularly!) — Kronk",
+                "🥖 \"Look, a lovely golden-brown crust! What more do you want?\" — Kronk",
+                "🥖 \"My spinach puffs! ...Lift with your lower back, feel the burn!\" — Kronk"
+            ],
+            yzma: [
+                "🧪 \"Pull the lever, Kronk... WRONG LEVERRRR!\" — Yzma",
+                "🧪 \"To the secret lab! ...Ah, lower the door.\" — Yzma",
+                "🧪 \"Smash it with a hammer! I'll boil it, I'll bake it, I'll liquidize it!\" — Yzma",
+                "🧪 \"Is that my voice? Is that my voice?! Oh well.\" — Yzma"
+            ]
+        };
+
+        function playKuzcoQuote(character) {
+            playHarpPluck();
+            const arr = grooveQuotes[character];
+            const randomQuote = arr[Math.floor(Math.random() * arr.length)];
+            document.getElementById('quote-display').innerText = randomQuote;
+        }
+
+        // ARCADE CLAW CONTROLLER: POSITION POSITION EVALUATION
+        let clawHorizontalPct = 50; 
+        function shiftClaw(direction) {
+            synthTone(400, 'sine', 0.05, 0.02);
+            clawHorizontalPct += (direction * 10);
+            if (clawHorizontalPct < 15) clawHorizontalPct = 15;
+            if (clawHorizontalPct > 85) clawHorizontalPct = 85;
+            
+            const head = document.getElementById('claw-head');
+            const cable = document.getElementById('claw-cable');
+            head.style.left = clawHorizontalPct + '%';
+            cable.style.left = clawHorizontalPct + '%';
+        }
+
+        function executeClawDrop() {
+            const head = document.getElementById('claw-head');
+            const cable = document.getElementById('claw-cable');
+            const target = document.getElementById('out-toystory');
+            
+            // Physical Drop Down
+            head.style.transform = 'translateY(55px) scale(1.25)';
+            cable.style.height = '56px';
+            synthTone(320, 'triangle', 0.3, 0.04);
+            
+            setTimeout(() => {
+                // Physical Pull Back Up
+                head.style.transform = 'translateY(0px) scale(1)';
+                cable.style.height = '32px';
+                
+                // Evaluate what alien is active right now
+                const currentGreenIndex = document.getElementById('alien-0').innerText === '💚' ? 0 : (document.getElementById('alien-1').innerText === '💚' ? 1 : 2);
+                const sweetSpots = [22, 50, 78];
+                const activeTargetPct = sweetSpots[currentGreenIndex];
+                
+                if (Math.abs(clawHorizontalPct - activeTargetPct) <= 12) {
+                    synthTone(880, 'sine', 0.6, 0.05);
+                    document.getElementById(`alien-${currentGreenIndex}`).innerText = '🎉';
+                    target.innerText = `🚀 "THE CLAWWW! It moves!" The little green aliens chant in worship: "You have saved us from the pit to a life of eternal gratitude!"`;
+                    pushRealmSync('toystory');
+                } else {
+                    synthTone(150, 'sawtooth', 0.4, 0.04);
+                    target.innerText = "🛸 Claws squeezed empty air! Line up with the pulsing 💚 alien and drop again!";
+                }
+            }, 600);
+        }
+
+        function engageCompass() {
+            synthTone(349.23, 'sine', 0.6, 0.04);
+            const dial = document.getElementById('compass-wheel');
+            const target = document.getElementById('out-pirates');
+            const deg = Math.floor(Math.random() * 1440) + 2160;
+            dial.style.transform = `rotate(${deg}deg)`;
+            target.innerText = "⚓ Navigating through the mermaid lagoon waves...";
+            setTimeout(() => {
+                target.innerText = `👑 Dial Locked! Captain Jack Sparrow gasps: "The compass doesn't point north, mate. It points straight to what ya want most."`;
+                pushRealmSync('pirates');
+            }, 2500);
+        }
+
+        function steerVessel(dir) {
+            synthTone(392, 'sine', 0.3, 0.04);
+            const boat = document.getElementById('vessel-node');
+            const target = document.getElementById('out-moana');
+            
+            if(dir === 'left') { 
+                boat.style.left = '12px';
+                target.innerText = "🌊 Turning portside! Watch out for the Kakamora coconut pirates!";
+            } else {
+                boat.style.left = '82px';
+                target.innerText = `🌀 The ancient ocean currents guide you perfectly! The glowing spiral emblem blazes`;
+                pushRealmSync('moana');
+            }
+        }
+
+        function pingDoor(channel) {
+            if(channel === 2) {
+                synthTone(659.25, 'sine', 0.5, 0.04);
+                const target = document.getElementById('out-monsters');
+                target.innerText = `🌸 "KITTY!" You uncovered Boo's precise pink flower door closet connection! Sulley and Mike Wazowski jump for joy as the laugh power meter overflows!`;
+                pushRealmSync('monsters');
+            } else {
+                synthTone(190, 'sawtooth', 0.3, 0.05);
+                const target = document.getElementById('out-monsters');
+                target.innerText = "🚪 ROAR! That's just a regular boring closet door. Scan the other frames for the pink flower details!";
+            }
+        }
+
+        function syncSlipper() {
+            synthTone(523.25, 'sine', 0.9, 0.04);
+            document.getElementById('chrono-clock').innerText = "12:00:00 AM 🏰";
+            const target = document.getElementById('out-cinderella');
+            target.innerText = `"A perfect fit! Even miracles take a little time... The grand duke proclaims: 'No matter what happens, the true princess has been found!' Bibbidi-Bobbidi-Boo!"`;
+            pushRealmSync('cinderella');
+        }
+
+        let roseEnergy = 0;
+        function energizeRose() {
+            synthTone(698.46, 'sine', 0.2, 0.04);
+            roseEnergy += 34;
+            if(roseEnergy > 100) roseEnergy = 100;
+            document.getElementById('rose-bar').style.w = roseEnergy + '%';
+            document.getElementById('rose-bar').style.width = roseEnergy + '%';
+            
+            if(roseEnergy >= 100) {
+                document.getElementById('rose-sigil').innerText = "🌹";
+                const target = document.getElementById('out-beauty');
+                target.innerText = `"The final falling petal is saved! Tale as old as time, song as old as rhyme... The stained-glass windows shift, and the enchanted castle spell is broken completely!"`;
+                pushRealmSync('beauty');
+            } else {
+                document.getElementById('out-beauty').innerText = `✨ Charging magical warding dome: ${roseEnergy}% protected! Keep pouring dust!`;
+            }
+        }
+
+        let rubs = 0;
+        function rubLampMechanism() {
+            synthTone(466.16, 'sine', 0.4, 0.04);
+            rubs++;
+            document.getElementById('rub-count').innerText = rubs;
+            const lamp = document.getElementById('lamp-sigil');
+            lamp.style.transform = 'scale(1.3) rotate(-15deg)';
+            setTimeout(() => lamp.style.transform = 'scale(1) rotate(0)', 300);
+            
+            if(rubs >= 3) {
+                const target = document.getElementById('out-aladdin');
+                target.innerText = `"Ten thousand years will give you such a crick in the neck!" The Genie bursts out: "A whole new world lies ahead, ${princessTitle}! You look absolutely shining, shimmering, splendid under the stars."`;
+                pushRealmSync('aladdin');
+            } else {
+                document.getElementById('out-aladdin').innerText = "🪔 The lamp sparks blue sparks... give it another rub!";
+            }
+        }
+
+        function crystallizeIce() {
+            synthTone(1046.50, 'sine', 0.8, 0.03);
+            document.getElementById('ice-crystal').className = "text-5xl text-sky-200 filter drop-shadow-[0_0_20px_#fff] scale-125 transition-all";
+            const target = document.getElementById('out-frozen');
+            target.innerText = `❄️ Infinite ice spires locked together! Elsa proclaims: "The cold never bothered me anyway!" Your gorgeous shimmering frost palace is securely standing on the peak.`;
+            pushRealmSync('frozen');
+        }
+    </script>
+</body>
+</html>
